@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Digitální podpis TXT</title>
+    <style>
+        body { font-family: Arial; max-width: 700px; margin: auto; }
+        textarea { width: 100%; height: 200px; }
+        button { margin-top: 10px; padding: 10px; }
+    </style>
+</head>
+<body>
+
+<h2>Podpis TXT dokumentu</h2>
+
+<input type="file" id="fileInput" accept=".txt"><br><br>
+
+<textarea id="textContent" placeholder="Obsah souboru..."></textarea><br>
+
+<label>Vyber certifikát:</label>
+<select id="keySelect">
+    <option value="ABC123">Jan Novák</option>
+    <option value="XYZ789">Eva Svobodová</option>
+</select><br>
+
+<button onclick="signDocument()">Podepsat</button>
+
+<h3>Výsledek:</h3>
+<textarea id="output"></textarea>
+
+<button onclick="downloadFile()">Stáhnout</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
